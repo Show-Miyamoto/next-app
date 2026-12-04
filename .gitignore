@@ -39,3 +39,28 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# keys / credentials
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+credentials.json
+service-account*.json
+!.env.example
+
+# logs
+*.log
+logs/
+
+# editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json
