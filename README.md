@@ -7,6 +7,7 @@
 - Next.js 16（App Router / Turbopack）
 - React 19
 - TypeScript
+- [Biome](https://biomejs.dev)（リンター / フォーマッター）
 - Tailwind CSS 4
 - パッケージマネージャー: [Bun](https://bun.sh)
 
@@ -28,12 +29,15 @@ bun dev
 
 ## 主なコマンド
 
-| コマンド | 内容 |
-| --- | --- |
-| `bun dev` | 開発サーバーを起動 |
-| `bun run build` | 本番用にビルド |
-| `bun start` | ビルド結果を起動 |
-| `bun run lint` | ESLint でコードをチェック |
+| コマンド            | 内容                                                |
+| ------------------- | --------------------------------------------------- |
+| `bun dev`           | 開発サーバーを起動                                  |
+| `bun run build`     | 本番用にビルド                                      |
+| `bun start`         | ビルド結果を起動                                    |
+| `bun run lint`      | ESLint でコードをチェック                           |
+| `bun run check`     | Biome でリントとフォーマットをチェック              |
+| `bun run check:fix` | Biome で自動修正（フォーマット・import 整理を含む） |
+| `bun run format`    | Biome でフォーマットのみ実行                        |
 
 ## ディレクトリ構成
 

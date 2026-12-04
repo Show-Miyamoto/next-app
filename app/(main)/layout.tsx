@@ -1,7 +1,7 @@
 const MainLayout = ({
   children,
 }: Readonly<{
-    children: React.React.ReactNode;
+  children: React.ReactNode;
 }>) => {
   return (
     <div className="flex">
@@ -9,6 +9,6 @@ const MainLayout = ({
       <main>{children}</main>
     </div>
   );
-}
+};
 
 export default MainLayout;
