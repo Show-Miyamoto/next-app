@@ -34,7 +34,7 @@ bun dev
 | `bun dev`           | 開発サーバーを起動                                  |
 | `bun run build`     | 本番用にビルド                                      |
 | `bun start`         | ビルド結果を起動                                    |
-| `bun run lint`      | ESLint でコードをチェック                           |
+| `bun run lint`      | Biome でリントのみ実行                              |
 | `bun run check`     | Biome でリントとフォーマットをチェック              |
 | `bun run check:fix` | Biome で自動修正（フォーマット・import 整理を含む） |
 | `bun run format`    | Biome でフォーマットのみ実行                        |
