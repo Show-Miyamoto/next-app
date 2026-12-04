@@ -39,6 +39,10 @@ bun dev
 | `bun run check:fix` | Biome で自動修正（フォーマット・import 整理を含む） |
 | `bun run format`    | Biome でフォーマットのみ実行                        |
 
+## エディタ設定（VS Code）
+
+拡張機能 [Biome](https://marketplace.visualstudio.com/items?itemName=biomejs.biome) をインストールすると、保存時に Biome で自動フォーマット・import 整理・安全な修正が行われます（設定は `.vscode/settings.json`）。プロジェクトを開くと拡張機能のインストールが提案されます。
+
 ## ディレクトリ構成
 
 ```
