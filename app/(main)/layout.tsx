@@ -1,12 +1,14 @@
+import SideMenu from '@/app/components/SideMenu/SideMenu';
+
 const MainLayout = ({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) => {
   return (
-    <div className="flex">
-      <div>サイドメニュー</div>
-      <main>{children}</main>
+    <div className="flex h-screen">
+      <SideMenu />
+      <main className='bg-red-300 flex-1 overflow-auto'>{children}</main>
     </div>
   );
 };
