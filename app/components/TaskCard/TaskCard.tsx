@@ -1,3 +1,6 @@
+import TaskDeleteButton from "./TaskDeleteButton/TaskDeleteButton";
+import TaskEditButton from "./TaskEditButton/TaskEditButton";
+
 const TaskCard = () => {
   const isCompleted = true; // TODO: replace with task data
   return (
@@ -19,8 +22,8 @@ const TaskCard = () => {
             {isCompleted ? "Completed" : "Incomplete"}
           </div>
           <div className="flex gap-4">
-            <div>編集</div>
-            <div>削除</div>
+            <TaskEditButton id="1" />
+            <TaskDeleteButton id="1" />
           </div>
         </div>
       </div>
