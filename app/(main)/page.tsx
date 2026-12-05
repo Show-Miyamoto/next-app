@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { MdAddTask } from "react-icons/md";
+import TaskCard from "@/app/components/TaskCard/TaskCard";
 
-export default function MainPare() {
+export default function MainPage() {
   return (
     <div className="text-gray-800 p-8 h-full overflow-auto pb-24">
       <header className="flex justify-between items-center">
@@ -14,7 +15,9 @@ export default function MainPare() {
           <div>Add Task</div>
         </Link>
       </header>
-      <div className="mt-8 flex flex-wrap gap-4">Task Card</div>
+      <div className="mt-8 flex flex-wrap gap-4">
+        <TaskCard />
+      </div>
     </div>
   );
 }
