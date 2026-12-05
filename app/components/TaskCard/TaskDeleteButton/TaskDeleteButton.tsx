@@ -9,7 +9,7 @@ const TaskDeleteButton: React.FC<TaskDeleteButtonProps> = ({ id }) => {
     <form action="">
       <button
         type="submit"
-        className="hover: text-gray-700
+        className="hover:text-gray-700
       text-lg cursor-pointer"
       >
         <FaTrashAlt />
